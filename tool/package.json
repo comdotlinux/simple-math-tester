@@ -3,7 +3,7 @@
   "description": "CI-only tools: the browser check for the offline web build and Biome; not an app dependency.",
   "type": "module",
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "playwright": "1.65.1"
   }
 }
