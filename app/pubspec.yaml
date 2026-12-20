@@ -13,13 +13,13 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: any # Pinned by flutter_localizations.
-  provider: ^6.1.5+1
+  provider: ^6.1.6
   material_ui: ^1.11.0
   shared_preferences: ^2.5.6
   audioplayers: ^6.8.1
   url_launcher: ^6.3.3
   # Only for the report a grown-up sends (lib/report.dart, issue #150).
-  http: ^1.6.0
+  http: ^1.7.0
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -28,7 +28,7 @@ dev_dependencies:
     sdk: flutter
   # Only integration_test_web/ uses it, to read the DOM in Chrome.
   web: ^1.1.2
-  math_expressions: ^3.2.0
+  math_expressions: ^3.2.1
 
 flutter:
   uses-material-design: true
